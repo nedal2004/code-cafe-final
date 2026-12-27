@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Café | Coffee, Code, Community</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+  <header id="top">
+    <a href="index.html">
+      <img src="images/logo.svg" alt="Code Café Logo" width="150">
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a href="reserve.html">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="hero">
+      <h1>Good coffee. Great code. Better company.</h1>
+      <p>Welcome to Code Café, a cozy place for students, developers, and curious minds. Grab your favorite drink,
+        open your laptop, and make something meaningful.</p>
+      <ul>
+        <li><strong>Fast Wi-Fi:</strong> Stay connected</li>
+        <li><strong>Study Corners:</strong> Find your focus</li>
+        <li><strong>Fresh Coffee:</strong> Fuel your ideas</li>
+      </ul>
+      <img src="images/hero.svg" alt="Code Café Hero" width="600">
+    </section>
+
+    <hr>
+
+    <section id="story">
+      <h2>More than a cup of coffee</h2>
+      <p>We created Code Café for people who love learning, building, and sharing ideas. Whether you are fixing a
+        bug before class or planning your next big project, there is a seat for you here.</p>
+    </section>
+
+    <hr>
+
+    <section id="menu">
+      <h2>The Student Menu</h2>
+
+
+
+      <div id="menu-controls">
+        <div class="control-group">
+          <label for="search-input">Search the menu</label>
+          <input type="search" id="search-input" placeholder="Try espresso">
+        </div>
+        <div class="control-group">
+          <label for="category-filter">Category</label>
+          <select id="category-filter">
+            <option value="all">All items</option>
+            <option value="coffee">Coffee</option>
+            <option value="bakery">Bakery</option>
+          </select>
+        </div>
+      </div>
+
+
+      <div id="menu-cards"></div>
+
+      <p id="no-matches" hidden>No menu items match your search.</p>
+
+      <!-- Favorites -->
+      <div id="favorites-section">
+        <h3>Favorites (<span id="favorites-count">0</span>)</h3>
+        <p id="favorites-empty">Your favorites will appear here for this visit.</p>
+        <ul id="favorites-list"></ul>
+        <p id="favorites-message" class="favorites-message" hidden></p>
+      </div>
+      <p><a href="reserve.html" class="btn">Planning a group study session? Reserve a table.</a></p>
+    </section>
+
+    <hr>
+
+    <section id="gallery">
+      <h2>Inside The Café</h2>
+      <figure>
+        <img src="images/gallery-team.svg" alt="Study Together" width="400">
+        <figcaption>Study together with your team.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/gallery-code.svg" alt="Build Something" width="400">
+        <figcaption>Build something amazing.</figcaption>
+      </figure>
+    </section>
+
+    <hr>
+
+    <section id="visit">
+      <h2>Come Say Hello</h2>
+      <address>
+        Code Café<br>
+        Student Street, Gaza City<br>
+        Palestine
+      </address>
+      <table border="1">
+        <caption>Weekly opening hours</caption>
+        <thead>
+          <tr>
+            <th align="center">Day</th>
+            <th align="center">Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Saturday &nbsp; &mdash;&nbsp; Wednesday</td>
+            <td rowspan="2">8:00 AM &nbsp;&nbsp;&nbsp;&nbsp; 9:00 PM</td>
+          </tr>
+          <tr>
+            <td>Thursday</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>2:00 PM - 9:00 PM</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2" align="center"><i>* Closed on public holidays</i></td>
+          </tr>
+        </tfoot>
+      </table>
+      <aside>
+        <h3>Student tip:</h3>
+        <p>Bring your charger, save your work often, and remember to take a break.</p>
+      </aside>
+    </section>
+
+    <hr>
+
+    <section id="media">
+      <h2>A tiny café moment</h2>
+      <p>Watch our introduction:</p>
+      <video width="400" controls>
+        <source src="media/intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p><a href="#top">Back to top</a></p>
+    <p>Coffee for your breaks. Space for your ideas.</p>
+    <p>&copy; 2026 Code Café. A student project.</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+
+</html>
