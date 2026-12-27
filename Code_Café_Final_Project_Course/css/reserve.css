@@ -1,0 +1,379 @@
+/* 1. General Styles */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #233a32;
+    background-color: #f7f6ef;
+}
+
+h1,
+h2,
+h3 {
+    color: #17493b;
+}
+
+h1 {
+    font-size: 32px;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-top: 5px;
+}
+
+a {
+    color: #14624d;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #9a5b26;
+    text-decoration: underline;
+}
+
+/* 2. Header and Navigation */
+header {
+    background-color: #143d32;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header img {
+    width: 150px;
+    height: auto;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 5px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    background-color: #245b49;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    color: #143d32;
+    background-color: #e5b96d;
+    text-decoration: none;
+}
+
+/* 3. Main Content */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.page-subtitle {
+    color: #233a32;
+    margin-bottom: 25px;
+}
+
+/* 4. Two-column layout */
+#reserve-layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 24px;
+    align-items: start;
+}
+
+/* 5. Form Card */
+form {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+fieldset {
+    border: 1px solid #d5d5d5;
+    border-radius: 6px;
+    padding: 14px 16px 18px;
+    margin: 0 0 18px;
+}
+
+legend {
+    color: #17493b;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 0 6px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #17493b;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 9px 10px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #233a32;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+select:focus {
+    outline: 2px solid #e5b96d;
+    outline-offset: 1px;
+    border-color: #e5b96d;
+}
+
+/* Date and Time */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.form-col {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Radio buttons */
+.radio-group {
+    margin-top: 4px;
+}
+
+.radio-group p {
+    margin: 0 0 6px;
+    color: #17493b;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.radio-options {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+}
+
+.radio-options input[type="radio"] {
+    margin: 0;
+    accent-color: #245b49;
+}
+
+.radio-options label {
+    display: inline;
+    font-weight: normal;
+    margin: 0;
+    font-size: 14px;
+    color: #233a32;
+}
+
+/* 6. Form buttons */
+.form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: inherit;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #245b49;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #e5b96d;
+    color: #143d32;
+}
+
+input[type="reset"] {
+    background-color: #e7efe8;
+    color: #17493b;
+    border: 1px solid #bfcfc3;
+}
+
+input[type="reset"]:hover {
+    background-color: #d5e2d6;
+}
+
+/* 7. Live Summary */
+#summary {
+    background-color: #e7efe8;
+    border: 1px solid #d5e2d6;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#summary h2 {
+    font-size: 19px;
+    color: #17493b;
+    margin: 0 0 12px;
+}
+
+.summary-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #d5e2d6;
+}
+
+.summary-item:last-of-type {
+    border-bottom: none;
+}
+
+.summary-label {
+    display: block;
+    font-weight: bold;
+    color: #17493b;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.summary-value {
+    display: block;
+    color: #233a32;
+    font-size: 14px;
+}
+
+.summary-value.empty {
+    color: #4a5a52;
+}
+
+.summary-note {
+    margin-top: 14px;
+    font-size: 13px;
+    color: #55665d;
+}
+
+/* 8. Error message */
+.error-message {
+    color: #8a2c2c;
+    background-color: #fbeaea;
+    border: 1px solid #e3b4b4;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin: 0 0 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Hidden helper */
+[hidden] {
+    display: none !important;
+}
+
+/* 9. Footer */
+footer {
+    background-color: #143d32;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: auto;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: #f5d49b;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* 10. Responsive Design */
+@media screen and (max-width: 800px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    #reserve-layout {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        order: 1;
+    }
+
+    #summary {
+        order: 2;
+    }
+}
+
+/*  ممكن نشيلها ما بتلزم كثير بتلزم للجوالات  */
+@media screen and (max-width: 520px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

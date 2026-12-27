@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table | Code Café</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/reserve.css">
+</head>
+
+<body>
+
+  <header id="top">
+    <a href="index.html">
+      <img src="images/logo.svg" alt="Code Café Logo" width="150">
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="reserve.html" class="active">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Reserve Your Table</h1>
+    <p class="page-subtitle">Pick a time and a spot for your next study session.</p>
+
+    <div id="reserve-layout">
+      <!-- Form Card -->
+      <form id="reserve-form">
+        <p id="form-error" class="error-message" hidden></p>
+
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Reservation Details</legend>
+
+          <div class="form-row">
+            <div class="form-col">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-col">
+              <label for="time">Time</label>
+              <select id="time" name="time" required>
+                <option value="">Choose a time</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="guests">Number of Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="1" selected>1 Person</option>
+            <option value="2">2 People</option>
+            <option value="3">3 People</option>
+            <option value="4+">4 or more</option>
+          </select>
+
+          <div class="radio-group">
+            <p>Preferred Seating</p>
+            <div class="radio-options">
+              <input type="radio" id="quiet" name="seating" value="quiet" required>
+              <label for="quiet">Quiet Zone</label>
+
+              <input type="radio" id="group" name="seating" value="group">
+              <label for="group">Group Table</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <input type="submit" value="Confirm Reservation">
+          <input type="reset" value="Clear Form">
+        </div>
+      </form>
+
+      <!-- Live Summary Card -->
+      <aside id="summary">
+        <h2>Reservation Summary</h2>
+
+        <div class="summary-item">
+          <span class="summary-label">Date</span>
+          <span id="sum-date" class="summary-value empty">Choose a date</span>
+        </div>
+
+        <div class="summary-item">
+          <span class="summary-label">Time</span>
+          <span id="sum-time" class="summary-value empty">Choose a time</span>
+        </div>
+
+        <div class="summary-item">
+          <span class="summary-label">Guests</span>
+          <span id="sum-guests" class="summary-value">1 Person</span>
+        </div>
+
+        <div class="summary-item">
+          <span class="summary-label">Seating</span>
+          <span id="sum-seating" class="summary-value empty">Choose a seating area</span>
+        </div>
+
+        <p class="summary-note">This is a demo reservation.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Code Café. A student project.</p>
+  </footer>
+
+  <script src="js/reserve.js"></script>
+</body>
+
+</html>
